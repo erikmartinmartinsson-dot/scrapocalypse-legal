@@ -16,7 +16,7 @@ We grant you a personal, non-exclusive, non-transferable, revocable license to d
 
 ## 4. Virtual currency and items
 
-The Game includes virtual currency and virtual items ("Virtual Content"). You can earn Virtual Content by playing or by watching optional ads. Crystals are the only Virtual Content you can also buy with real money, and they are used for upgrades and, where offered, cosmetic items such as weapon skins. You can see what you will receive before you spend them.
+The Game includes virtual currency and virtual items ("Virtual Content"). You can earn Virtual Content by playing or by watching optional ads. Crystals are the only Virtual Content you can also buy with real money, and they are used for upgrades. You can see what you will receive before you spend them.
 
 - Virtual Content can only be used inside the Game, for example for upgrades. It cannot be exchanged for money or real-world goods, sold, or transferred to other players.
 - You receive a limited license to use Virtual Content. You do not own it.
